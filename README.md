@@ -34,7 +34,3 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ashutoshrana434&theme=tokyonight" />
 </p>
 
----
-## 🌐 Connect with Me
-- 💼 LinkedIn: [https://www.linkedin.com/in/YOUR-LINKEDIN  ](https://www.linkedin.com/in/ashutosh-rana-4a668a22b/)
-- 📧 Email: reachtoashurana@gmail.com
